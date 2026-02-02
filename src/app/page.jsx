@@ -7,6 +7,7 @@ import IntroScreen from "@/components/screens/IntroScreen"
 import CakeScreen from "@/components/screens/CakeScreen"
 import PhotosScreen from "@/components/screens/PhotosScreen"
 import MessageScreen from "@/components/screens/MessageScreen"
+import Balloons from "@/components/Balloons"
 
 export default function HomePage() {
   const [currentScreen, setCurrentScreen] = useState(0)
@@ -21,7 +22,7 @@ export default function HomePage() {
 
   return (
     <main className="min-h-screen overflow-hidden relative">
-
+      <Balloons />
       <div className="relative z-10 flex min-h-screen items-center justify-center p-4 md:p-6">
         <AnimatePresence mode="wait">
           <motion.div
@@ -46,7 +47,7 @@ export default function HomePage() {
           delay: 1,
         }}
         className="fixed bottom-4 right-4 text-sm text-black/40 pointer-events-none z-50 font-light">
-        @anujbuilds
+        Amine Kallel
       </motion.div>
     </main>
   )
